@@ -179,3 +179,4 @@ teamsData.forEach(item => {
 console.log('A =', A);
 console.log('B =', B);
 */
+
